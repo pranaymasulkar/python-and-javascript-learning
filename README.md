@@ -172,6 +172,6 @@ git commit -m "Build employee management mini project"
 
 Become a confident **Full Stack Developer with Python Backend and AI Engineering skills**, capable of designing, developing, testing and deploying production-ready applications.
 
----
+-------
 
 *****Learning by building. Practicing by comparing. Improving every day.***** 🚀
